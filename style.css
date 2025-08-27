@@ -1,0 +1,115 @@
+@font-face {
+    font-family: 'pok';
+    src: url(Pokemon\ Solid.ttf);
+}
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    padding: 0 0 60px 0;
+
+}
+#vitrine {
+    width: 100vw;
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; /* Alinha mais para cima, mas permite margem */
+    align-items: center;
+    gap: 40px; /* Espaço entre as duas linhas */
+    padding-top: 80px; /* Move tudo para baixo */
+}
+
+#vitrine .linha {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* Espaço entre as cartas */
+    width: 100%;
+}
+
+#vitrine .cartas {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+
+#vitrine .cartas img{
+    height: 70%;
+    width: 60%;
+}
+.botao-comprar {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, transform 0.1s ease;
+    font-weight: bold;
+}
+.botao-comprar:hover {
+    background-color: #45a049;
+}
+
+.botao-comprar:active {
+    transform: translateY(2px);
+}
+h1{
+    text-align: center;
+    font-family: 'pok';
+    font-size: 40px;
+}
+.caixa-pesquisa {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: inline-flex;
+    align-items: center;
+    border: 2px solid #ccc;
+    border-radius: 25px;
+    overflow: hidden;
+    background: #fff;
+  }
+  
+  .campo-pesquisa {
+    border: none;
+    padding: 8px 12px;
+    outline: none;
+    flex: 1; 
+  }
+  
+  .botao-pesquisa {
+    border: none;
+    background: #eee;
+    padding: 8px 16px;
+    cursor: pointer;
+  }
+  
+  .botao-pesquisa:hover {
+    background: #ddd;
+  }
+  
+  
+  .botao-pesquisa:hover {
+    background-color: #0056b3; 
+  }
+footer{
+    text-align: center;
+    padding: 20px;
+    background-color: #ffd60a;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+ 
+}
